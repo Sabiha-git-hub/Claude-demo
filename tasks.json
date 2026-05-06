@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "task": "workshop",
+    "complete": false
+  },
+  {
+    "id": 2,
+    "task": "cooking",
+    "complete": true
+  },
+  {
+    "id": 3,
+    "task": "shopping",
+    "complete": false
+  },
+  {
+    "id": 4,
+    "task": "cleaning",
+    "complete": true
+  }
+]
